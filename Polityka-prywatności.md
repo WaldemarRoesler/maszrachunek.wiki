@@ -8,8 +8,8 @@ Ta polityka opisuje, jak aplikacja mobilna Masz Rachunek („Aplikacja”) przet
 
 Administratorem danych związanych z Aplikacją jest jej wydawca („Administrator”).
 
-**Wydawca / Administrator:** [UZUPEŁNIJ IMIĘ I NAZWISKO LUB NAZWĘ FIRMY]  
-**Kontakt w sprawach prywatności:** [UZUPEŁNIJ ADRES E-MAIL PRZED PUBLIKACJĄ]
+**Wydawca / Administrator:** Waldemar Roesler 
+**Kontakt w sprawach prywatności:** wroesler91@gmail.com
 
 ## Jakie informacje zapisuje Aplikacja
 
